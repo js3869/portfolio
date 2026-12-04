@@ -26,3 +26,8 @@ Compressor pressure ratio = 13.02/3.73 = 3.49 KPa
 $h_{1}$ = 366.52 kJ/kg 
 $s_{1}$ = 1.5987 kJ/kg·K 
 $v_{1}$ = 0.0482 m³/kg 
+
+**State 3**
+$h_{3}$ = 269.85 kJ/kg 
+
+**State 4**
