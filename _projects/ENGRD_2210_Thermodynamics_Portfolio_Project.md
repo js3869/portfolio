@@ -8,4 +8,9 @@ image: /assets/images/function-graph.png
 imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
 ---
 
-#Part A
+# Part A
+Evaporator pressure at 5 ◦C = 3.73 bar = 373 KPa
+Condenser pressure at 50 ◦C = 13.02 bar = 1302 KPa
+Compressor pressure ratio = 13.02/3.73 = 3.49 KPa 
+
+# Part B 
