@@ -1,6 +1,6 @@
 ---
 layout: project
-title: ENGRD 2210: Thermodynamics Portfolio Project
+title: ENGRD 2210 Thermodynamics Portfolio Project
 description: A redesigned system automobile air-conditioning system to use R-1234yf instead of R-134a,
 
 featured: True  # change to true to always show this project on your home page
