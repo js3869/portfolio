@@ -20,3 +20,9 @@ Compressor pressure ratio = 13.02/3.73 = 3.49 KPa
 
 
 # Part B 
+
+**State 1** 
+
+$h_{1}$ = 366.52 
+$s_{1}$ = 1.5987
+$v_{1}$ = 0.0482
