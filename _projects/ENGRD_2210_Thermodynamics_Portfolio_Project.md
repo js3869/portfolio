@@ -55,4 +55,18 @@ $n_{c}$  = $$\frac{h_{2s} - h_1}{h_2 - h_1}$$
 
 $h_{2}$ = $$\frac{h_{2s} - h_1}{n_c}$$ + $h_{1}$ =  $$\frac{388.5875 - 366.52}{0.75}$$ + 366.52 = 398.94 kJ/kg
 
+# Part C 
+
+Refrigeration effect
+
+Required refrigerant mass flow rate
+
+Compressor power
+
+Cooling COP
+
+Condenser heat-rejection rate
+
+Compressor inlet volumetric flow rate
+
 
