@@ -35,7 +35,7 @@ $h_{3}$ = 269.85 kJ/kg
 
 h = $h_{f}$ + x($h_{g}$ - $h_{f}$)
 
-x = x = \frac{s - s_f}{s_g - s_f} = \frac{s - s_f}{s_{fg}}
+x = $$\frac{s - s_f}{s_g - s_f} = \frac{s - s_f}{s_{fg}}$$
 
 x = $$\frac{269.85 - 206.51}{366.52 - 206.51 }$$
 
