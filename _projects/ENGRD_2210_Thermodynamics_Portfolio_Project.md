@@ -65,11 +65,9 @@ $q_e = h_1 - h_4 = h_1 - h_3$ = 366.52 - 269.85 = 96.67 kJ/kg
 
 mass flow rate = $$\frac{Q_e}{q_e}$$ = 6.5/96.67 = 0.067 kg/s
 
+**Compressor power**
 
-
-Required refrigerant mass flow rate
-
-Compressor power
+$$\dot{W}_c = \dot{m}(h_2 - h_1) = 0.067(398.94 - 366.52)$$ = 2.18 kW
 
 Cooling COP
 
