@@ -59,9 +59,12 @@ $h_{2}$ = $$\frac{h_{2s} - h_1}{n_c}$$ + $h_{1}$ =  $$\frac{388.5875 - 366.52}{0
 
 **Refrigeration effect**
 
-$$q_e = h_1 - h_4 = h_1 - h_3$$
+$q_e = h_1 - h_4 = h_1 - h_3$ = 366.52 - 269.85 = 96.67 kJ/kg
 
-### 2. Refrigerant mass flow rate
+**Refrigerant mass flow rate**
+
+mass flow rate = $$\frac{Q_e}{q_e}$$ 
+
 
 
 Required refrigerant mass flow rate
