@@ -71,6 +71,9 @@ $$\dot{W}_c = \dot{m}(h_2 - h_1) = 0.067(398.94 - 366.52)$$ = 2.18 kW
 
 Cooling COP
 
+$${COP}_R = \frac{\dot{Q}_e}{\dot{W}_c}$$ = 6.5/2.18 = 2.98
+
+
 Condenser heat-rejection rate
 
 Compressor inlet volumetric flow rate
