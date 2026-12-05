@@ -76,6 +76,9 @@ $${COP}_R = \frac{\dot{Q}_e}{\dot{W}_c}$$ = 6.5/2.18 = 2.98
 
 Condenser heat-rejection rate
 
-Compressor inlet volumetric flow rate
+$$\dot{Q}_c = \dot{Q}_e + \dot{W}_c$$ = 6.50 + 2.18 = 8.68 kW
 
+Compressor inlet volumetric flow rate 
+
+$$\dot{V}_1 = \dot{m}\,v_1$$ = (0.067)(0.0482) = 0.003229 m³/kg 
 
