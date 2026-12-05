@@ -57,7 +57,12 @@ $h_{2}$ = $$\frac{h_{2s} - h_1}{n_c}$$ + $h_{1}$ =  $$\frac{388.5875 - 366.52}{0
 
 # Part C 
 
-Refrigeration effect
+**Refrigeration effect**
+
+$$q_e = h_1 - h_4 = h_1 - h_3$$
+
+### 2. Refrigerant mass flow rate
+
 
 Required refrigerant mass flow rate
 
