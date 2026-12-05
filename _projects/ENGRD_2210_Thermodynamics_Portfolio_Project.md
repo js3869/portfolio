@@ -63,7 +63,7 @@ $q_e = h_1 - h_4 = h_1 - h_3$ = 366.52 - 269.85 = 96.67 kJ/kg
 
 **Refrigerant mass flow rate**
 
-mass flow rate = $$\frac{Q_e}{q_e}$$ 
+mass flow rate = $$\frac{Q_e}{q_e}$$ = 6.5/96.67 = 0.067 kg/s
 
 
 
