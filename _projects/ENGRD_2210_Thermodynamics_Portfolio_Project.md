@@ -132,3 +132,4 @@ $\frac{P\_2 - P\_{2,134a}}{P\_{2,134a}} \times 100$ = (13.023 - 13.189)/13.189 Ã
 
 The new R-1234yf system has a 1.3% decrease in condenser pressure
 
+8. R-1234yf has a 96.67 kJ/kg refrigeration effect compared tot eh original 129.20 kJ/kg. This means a higher mass flow rate and compressor inlet volume flow are needed to do the same amount of cooling.
