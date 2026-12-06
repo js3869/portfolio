@@ -84,49 +84,51 @@ $$\dot{V}_1 = \dot{m}\,v_1$$ = (0.067)(0.0482) = 0.003229 m³/kg
 
 # part D 
 
+## Part D
+
 **1. Mass flow rate change**
 
-$`\frac{\dot{m} - \dot{m}_{134a}}{\dot{m}_{134a}} \times 100`$ = (0.06724 - 0.05031)/0.05031 × 100 = 33.7%
+$\frac{\dot{m} - \dot{m}\_{134a}}{\dot{m}\_{134a}} \times 100$ = (0.067 - 0.05031)/0.05031 × 100 = 33.2%
 
+The new R-1234yf system has a 33.2% increase in mass flow rate
 
-The new R_1234yf system has a 33.7% increase in mass flow rate 
+**2. Compressor inlet volumetric flow rate change**
 
-**2. compressor inlet volumetric flow rate change**
+$\frac{\dot{V}\_1 - \dot{V}\_{1,134a}}{\dot{V}\_{1,134a}} \times 100$ = (0.003229 - 0.002830)/0.002830 × 100 = 14.1%
 
-$\frac{\dot{V}\_1 - \dot{V}\_{1,134a}}{\dot{V}\_{1,134a}} \times 100$ = (11.68 - 10.19)/10.19 × 100 = 14.6%
-
-The new R_1234yf system has a 14.6% increase in  compressor inlet volumetric flow rate
+The new R-1234yf system has a 14.1% increase in compressor inlet volumetric flow rate
 
 **3. Compressor displacement change**
 
-$\frac{V\_d}{V\_{d,134a}} = \frac{\dot{V}\_1}{\dot{V}\_{1,134a}}$ = 11.68/10.19 = 1.146
+$\frac{V\_d}{V\_{d,134a}} = \frac{\dot{V}\_1}{\dot{V}\_{1,134a}}$ = 0.003229/0.002830 = 1.141
 
-The new R-1234yf system needs a compressor with 14.6% more displacement
+The new R-1234yf system needs a compressor with 14.1% more displacement
 
 **4. Compressor power change**
 
-$\frac{\dot{W}\_c - \dot{W}\_{c,134a}}{\dot{W}\_{c,134a}} \times 100$ = (1.98 - 1.79)/1.79 × 100 = 10.6%
+$\frac{\dot{W}\_c - \dot{W}\_{c,134a}}{\dot{W}\_{c,134a}} \times 100$ = (2.18 - 1.79)/1.79 × 100 = 21.8%
 
-The new R-1234yf system has a 10.6% increase in compressor power
+The new R-1234yf system has a 21.8% increase in compressor power
 
 **5. Cooling COP change**
 
-$\frac{\text{COP}\_R - \text{COP}\_{R,134a}}{\text{COP}\_{R,134a}} \times 100$ = (3.29 - 3.63)/3.63 × 100 = -9.4%
+$\frac{\text{COP}\_R - \text{COP}\_{R,134a}}{\text{COP}\_{R,134a}} \times 100$ = (2.98 - 3.63)/3.63 × 100 = -17.9%
 
-The new R-1234yf system has a 9.4% decrease in cooling COP
+The new R-1234yf system has a 17.9% decrease in cooling COP
 
 **6. Condenser heat-rejection rate change**
 
-$\frac{\dot{Q}\_c - \dot{Q}\_{c,134a}}{\dot{Q}\_{c,134a}} \times 100$ = (8.48 - 8.29)/8.29 × 100 = 2.3%
+$\frac{\dot{Q}\_c - \dot{Q}\_{c,134a}}{\dot{Q}\_{c,134a}} \times 100$ = (8.68 - 8.29)/8.29 × 100 = 4.7%
 
-The new R-1234yf system has a 2.3% increase in condenser heat-rejection rate
+The new R-1234yf system has a 4.7% increase in condenser heat-rejection rate
 
-**7. Evaporator pressure change**
+**7. pressure change**
 
 $\frac{P\_1 - P\_{1,134a}}{P\_{1,134a}} \times 100$ = (3.731 - 3.626)/3.626 × 100 = 2.9%
 
 The new R-1234yf system has a 2.9% increase in evaporator pressure
 
+$\frac{P\_2 - P\_{2,134a}}{P\_{2,134a}} \times 100$ = (13.023 - 13.189)/13.189 × 100 = -1.3%
 
-
+The new R-1234yf system has a 1.3% decrease in condenser pressure
 
