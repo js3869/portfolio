@@ -84,10 +84,17 @@ $$\dot{V}_1 = \dot{m}\,v_1$$ = (0.067)(0.0482) = 0.003229 m³/kg
 
 # part D 
 
-1. Mass flow rate
+**1. Mass flow rate change**
 
+$\frac{\dot{m} - \dot{m}_{134a}}{\dot{m}_{134a}} \times 100 = \frac{0.06724 - 0.05031}{0.05031} \times 100 = 33.7\%$
 
-$$\frac{\dot{m} - \dot{m}_{134a}}{\dot{m}_{134a}} \times 100 = \frac{0.06724 - 0.05031}{0.05031} \times 100 = 33.7\%$$
+The new R_1234yf system has a 33.7% increase in mass flow rate 
+
+**2. compressor inlet volumetric flow rate change**
+
+$\frac{\dot{V}_1 - \dot{V}_{1,134a}}{\dot{V}_{1,134a}} \times 100 = \frac{11.68 - 10.19}{10.19} \times 100 = 14.6\%$
+
+The new R_1234yf system has a 14.6% increase in  compressor inlet volumetric flow rate
 
 
 
