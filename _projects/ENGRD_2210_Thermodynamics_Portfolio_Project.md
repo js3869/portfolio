@@ -86,7 +86,7 @@ $$\dot{V}_1 = \dot{m}\,v_1$$ = (0.067)(0.0482) = 0.003229 m³/kg
 
 1. Mass flow rate
 
-\frac{\dot{m} - \dot{m}_{134a}}{\dot{m}_{134a}} \times 100$$
-   
+$$\frac{\dot{m}_{yf} - \dot{m}_{134a}}{\dot{m}_{134a}} \times 100$$
+
 $$\frac{0.06724 - 0.05031}{0.05031} \times 100$$ = 33.7
 
