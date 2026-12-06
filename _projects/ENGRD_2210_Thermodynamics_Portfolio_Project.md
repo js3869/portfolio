@@ -84,8 +84,6 @@ $$\dot{V}_1 = \dot{m}\,v_1$$ = (0.067)(0.0482) = 0.003229 m³/kg
 
 # part D 
 
-## Part D
-
 **1. Mass flow rate change**
 
 $\frac{\dot{m} - \dot{m}\_{134a}}{\dot{m}\_{134a}} \times 100$ = (0.067 - 0.05031)/0.05031 × 100 = 33.2%
@@ -133,3 +131,14 @@ $\frac{P\_2 - P\_{2,134a}}{P\_{2,134a}} \times 100$ = (13.023 - 13.189)/13.189 �
 The new R-1234yf system has a 1.3% decrease in condenser pressure
 
 8. R-1234yf has a 96.67 kJ/kg refrigeration effect compared tot eh original 129.20 kJ/kg. This means a higher mass flow rate and compressor inlet volume flow are needed to do the same amount of cooling.
+
+# Tables
+**R-1234yf state table**
+
+| State | Description | P (bar) | T (°C) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
+|---|---|---|---|---|---|---|
+| 1 | Saturated vapor | 3.73 | 5 | 366.52 | 1.5987 | 0.0482 |
+| 2s | Wet mixture, x = 0.972 | 13.02 | 50 | 388.59 | 1.5987 | - |
+| 2 | Superheated vapor | 13.02 | 55.5 | 398.94 | - | - |
+| 3 | Saturated liquid | 13.02 | 50 | 269.85 | - | - |
+| 4 | Two-phase mixture, x = 0.396 | 3.73 | 5 | 269.85 | - | - |
