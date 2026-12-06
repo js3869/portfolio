@@ -142,3 +142,20 @@ The new R-1234yf system has a 1.3% decrease in condenser pressure
 | 2 | Superheated vapor | 13.02 | 55.5 | 398.94 | - | - |
 | 3 | Saturated liquid | 13.02 | 50 | 269.85 | - | - |
 | 4 | Two-phase mixture, x = 0.396 | 3.73 | 5 | 269.85 | - | - |
+
+
+**R-134a vs R-1234yf comparison**
+
+| Quantity | R-134a | R-1234yf | Change |
+|---|---|---|---|
+| Evaporator pressure (bar abs) | 3.626 | 3.73 | +2.9% |
+| Condenser pressure (bar abs) | 13.189 | 13.02 | -1.3% |
+| Pressure ratio | 3.64 | 3.49 | -4.1% |
+| Refrigeration effect (kJ/kg) | 129.20 | 96.67 | -25.2% |
+| Refrigerant mass flow rate (kg/s) | 0.05031 | 0.067 | +33.2% |
+| Compressor discharge enthalpy (kJ/kg) | 286.22 | 398.94 | not comparable* |
+| Compressor power (kW) | 1.79 | 2.18 | +21.8% |
+| Cooling COP | 3.63 | 2.98 | -17.9% |
+| Condenser heat rejection (kW) | 8.29 | 8.68 | +4.7% |
+| Compressor inlet volume flow (m³/h) | 10.19 | 11.62 | +14.1% |
+
