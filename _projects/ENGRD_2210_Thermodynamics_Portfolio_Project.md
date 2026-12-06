@@ -153,7 +153,7 @@ The new R-1234yf system has a 1.3% decrease in condenser pressure
 | Pressure ratio | 3.64 | 3.49 | -4.1% |
 | Refrigeration effect (kJ/kg) | 129.20 | 96.67 | -25.2% |
 | Refrigerant mass flow rate (kg/s) | 0.05031 | 0.067 | +33.2% |
-| Compressor discharge enthalpy (kJ/kg) | 286.22 | 398.94 | not comparable* |
+| Compressor discharge enthalpy (kJ/kg) | 286.22 | 398.94 | +14.1% |
 | Compressor power (kW) | 1.79 | 2.18 | +21.8% |
 | Cooling COP | 3.63 | 2.98 | -17.9% |
 | Condenser heat rejection (kW) | 8.29 | 8.68 | +4.7% |
