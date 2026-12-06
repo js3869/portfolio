@@ -82,3 +82,7 @@ Compressor inlet volumetric flow rate
 
 $$\dot{V}_1 = \dot{m}\,v_1$$ = (0.067)(0.0482) = 0.003229 m³/kg 
 
+# part D 
+
+1. $$\frac{0.06724 - 0.05031}{0.05031} \times 100$$ = 33.7
+
