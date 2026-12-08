@@ -26,9 +26,9 @@ $$6\ \text{m} \qquad \text{and} \qquad \sqrt{3^2 + 2^2} = 3.6\ \text{m}$$
  
 ### Material: structural steel
  
-| Density | Yield tension, $\sigma_y$ | $E$ | 
-|---|---|---|---|---|
-| $7860\ \text{kg/m}^3$ | $250\ \text{MPa}$  | $200\ \text{GPa}$ ($29\times10^6\ \text{psi}$) |
+| Density | Yield tension, $\sigma_y$ | $E$ |
+|---|---|---|
+| $7860\ \text{kg/m}^3$ | $250\ \text{MPa}$ | $200\ \text{GPa}$ ($29\times10^6\ \text{psi}$) |
  
 ### Prototype
  <img width="900" height="444" alt="Screenshot 2026-12-08 at 4 20 59 PM" src="https://github.com/user-attachments/assets/cf4e2a5f-7233-40d1-bcb2-7e04c21e53c3" />
@@ -104,29 +104,77 @@ For a solid circular member of radius $r$, $I = \dfrac{\pi}{4} r^4$, so
  
 $$\text{FOS} = \frac{P_{cr}}{P_{axial}} = \frac{\pi^2 E I}{L^2\,P_{axial}} = \frac{\dfrac{\pi^3 E r^4}{4L^2}}{P_{axial}}$$
  
+### Sizing the radius
+ 
 Member $BC$ governs because it carries the highest compressive axial load ($P_{axial} = 50{,}043\ \text{N}$):
  
 $$\text{FOS} = 2 = \frac{\dfrac{\pi^3 E r^4}{4L^2}}{BC}
 \quad\Longrightarrow\quad
 r = \left(\frac{2\,(BC)\,(4L^2)}{\pi^3 E}\right)^{1/4} = 39\ \text{mm}$$
  
-Using $L = 6\ \text{m}$ and $E = 200\ \text{GPa}$, this rounds up to $r = 40\ \text{mm}$ "just in case". Check:
+Using $L = 6\ \text{m}$ and $E = 200\ \text{GPa}$, this rounds up to $r = 40\ \text{mm}$ "just in case".
  
-$$\text{FOS} = \frac{\pi^2\,(200\times10^9)\left(\dfrac{\pi}{4}(0.04)^4\right)}{4L^2}\Bigg/ P_{axial}$$
+### FOS for each compression member with $r = 40\ \text{mm}$
  
-## 6. Fracture (Yield) Analysis
+With $r = 0.04\ \text{m}$ and $E = 200\ \text{GPa}$:
+ 
+$$I = \frac{\pi}{4}(0.04)^4 = 2.011\times10^{-6}\ \text{m}^4$$
+ 
+$$\text{FOS} = \frac{\pi^2 (200\times10^9)(2.011\times10^{-6})}{L^2\,P_{axial}} = \frac{3.969\times10^{6}}{L^2\,P_{axial}}$$
+ 
+| Member | $L$ (m) | $P_{axial}$ (N) | $P_{cr}$ (N) | FOS |
+|---|---|---|---|---|
+| $AB$ | $\sqrt{13} = 3.606$ | $30{,}066$ | $305{,}293$ | $10.15$ |
+| $BC$ | $6$ | $50{,}043$ | $110{,}245$ | $2.20$ |
+| $CD$ | $\sqrt{13} = 3.606$ | $30{,}066$ | $305{,}293$ | $10.15$ |
+ 
+Example, member $BC$:
+ 
+$$P_{cr} = \frac{\pi^2 (200\times10^9)(2.011\times10^{-6})}{6^2} = 110{,}245\ \text{N}
+\qquad
+\text{FOS} = \frac{110{,}245}{50{,}043} = 2.20$$
+ 
+All three members exceed the required $\text{FOS} = 2$, and $BC$ is the critical one.
+ 
+## 6. Fracture (Yield) Analysis (Members in Tension)
  
 $$\text{FOS} = \frac{\sigma_y}{\sigma} = \frac{\sigma_y}{\dfrac{P}{\pi r^2}}, \qquad \sigma_y = 250\ \text{MPa (steel)}$$
  
-Members $BE$, $CE$, $AB$, and $CD$ carry $P = 6.76\ \text{kip} = 30{,}066\ \text{N}$, so they set the required radius:
+### Sizing the radius
+ 
+Members $BE$ and $CE$ carry the highest tensile load ($P = 6.76\ \text{kip} = 30{,}066\ \text{N}$), so they set the required radius:
  
 $$2 = \frac{250\times10^6}{\dfrac{30{,}066}{\pi r^2}}
 \quad\Longrightarrow\quad
 r = \sqrt{\frac{2\,(30{,}066)}{\pi\,(250\times10^6)}} = 8.75\ \text{mm}$$
  
+### FOS for each tension member with $r = 40\ \text{mm}$
+ 
+Cross-sectional area:
+ 
+$$A = \pi r^2 = \pi (0.04)^2 = 5.027\times10^{-3}\ \text{m}^2$$
+ 
+| Member | $P$ (N) | $\sigma = P/A$ (MPa) | FOS $= \sigma_y/\sigma$ |
+|---|---|---|---|
+| $AE$ | $25{,}021$ | $4.98$ | $50.2$ |
+| $BE$ | $30{,}066$ | $5.98$ | $41.8$ |
+| $CE$ | $30{,}066$ | $5.98$ | $41.8$ |
+| $ED$ | $25{,}021$ | $4.98$ | $50.2$ |
+ 
+Example, member $BE$:
+ 
+$$\sigma = \frac{30{,}066}{5.027\times10^{-3}} = 5.98\ \text{MPa}
+\qquad
+\text{FOS} = \frac{250}{5.98} = 41.8$$
+ 
+All tension members are far above the required $\text{FOS} = 2$.
+ 
 ## 7. Result
  
-Buckling governs over yielding, so the larger radius from the buckling analysis is used:
+Buckling governs over yielding, so the radius from the buckling analysis is used for every member:
  
 $$\boxed{r = 40\ \text{mm}}$$
+ 
+The lowest factor of safety in the truss is $\text{FOS} = 2.20$, in compression member $BC$.
+ 
  
