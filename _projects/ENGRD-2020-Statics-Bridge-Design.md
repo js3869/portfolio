@@ -1,4 +1,4 @@
-<img width="900" height="444" alt="Screenshot 2026-12-08 at 4 20 59 PM" src="https://github.com/user-attachments/assets/d4353db2-732c-4347-9809-2d2521909b99" />
+
 ---
 layout: project
 title: ENGRD-2020-Statics-Bridge-Design
