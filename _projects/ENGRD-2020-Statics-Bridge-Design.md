@@ -211,6 +211,7 @@ All tension members are far above the required $\text{FOS} = 2$.
 
   <img width="900" height="444" alt="Screenshot 2026-12-08 at 4 20 59 PM" src="https://github.com/user-attachments/assets/f876c346-7dd8-4dcd-afee-1dee57716cf6" />
 
+Final Bridge design is the same as the prototype with a determined radius of 40mm
   
 Buckling governs over yielding, so the radius from the buckling analysis is used for every member:
  
