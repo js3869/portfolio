@@ -74,8 +74,9 @@ $$\frac{dM}{dx} = 7.5 - 1.25x = 0 \quad\Longrightarrow\quad x = \frac{7.5}{1.25}
 $$M_{max} = 7.5(6) - \frac{1.25(6)^2}{2} = 22.5$$
  
 ## 4. Method of Joints
- 
-The distributed load is lumped into joint loads: $3.75$ at $A$, $7.5$ at $E$, $3.75$ at $D$ (as drawn in the free-body diagram), with reactions of $7.5$ at $A$ and $D$. Diagonal members have direction cosines based on the $2\ \text{m}$ rise and $3\ \text{m}$ run, with $\sqrt{2^2+3^2} = \sqrt{13}$.
+ <img width="1026" height="479" alt="Screenshot 2026-12-08 at 5 00 59 PM" src="https://github.com/user-attachments/assets/0d1d19bb-fe11-455c-8381-509f1e952409" />
+
+The distributed load is lumped into joint loads: $3.75$ at $A$, $7.5$ at $E$, $3.75$ at $D$ , with reactions of $7.5$ at $A$ and $D$. Diagonal members have direction cosines based on the $2\ \text{m}$ rise and $3\ \text{m}$ run, with $\sqrt{2^2+3^2} = \sqrt{13}$.
  
 ### Joint $A$
  
