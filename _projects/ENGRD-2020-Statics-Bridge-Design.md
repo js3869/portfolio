@@ -11,8 +11,8 @@ description: Bridge Design given parameters
 | Parameter | Value |
 |---|---|
 | Span, $L$ | $12\ \text{m}$ |
-| Height, $h$ | $2\text{–}3\ \text{m}$ |
-| Width, $w$ | $2\ \text{m}$ |
+| Height, $h$ | $2\ \text{m}$ |
+| Width, $w$ | $6\ \text{m}$ |
 | Factor of safety | $\text{FOS} = 2$ |
 | Vertical load, $P$ | $30\ \text{kN}$ |
 | Max vertical deflection, $y_{max}$ | $0.025\ \text{m}$ |
