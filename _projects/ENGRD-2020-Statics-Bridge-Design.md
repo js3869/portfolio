@@ -177,4 +177,8 @@ $$\boxed{r = 40\ \text{mm}}$$
  
 The lowest factor of safety in the truss is $\text{FOS} = 2.20$, in compression member $BC$.
  
- 
+## AI usage: 
+Ai used solely to turn handwritten work in latex format for github. Then manually checked and edited
+
+<img width="567" height="700" alt="Screenshot 2026-12-08 at 5 10 30 PM" src="https://github.com/user-attachments/assets/0fad8b44-5670-4329-b7c8-cc9b6aa090f6" />
+
