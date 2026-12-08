@@ -121,6 +121,29 @@ With $r = 0.04\ \text{m}$ and $E = 200\ \text{GPa}$:
 $$I = \frac{\pi}{4}(0.04)^4 = 2.011\times10^{-6}\ \text{m}^4$$
  
 $$\text{FOS} = \frac{\pi^2 (200\times10^9)(2.011\times10^{-6})}{L^2\,P_{axial}} = \frac{3.969\times10^{6}}{L^2\,P_{axial}}$$
+
+Worked calculation for each member:
+ 
+**Member $AB$:**
+ 
+$$P_{cr} = \frac{\pi^2 (200\times10^9)(2.011\times10^{-6})}{(3.606)^2} = 305{,}293\ \text{N}
+\qquad
+\text{FOS} = \frac{305{,}293}{30{,}066} = 10.15$$
+ 
+**Member $BC$:**
+ 
+$$P_{cr} = \frac{\pi^2 (200\times10^9)(2.011\times10^{-6})}{6^2} = 110{,}245\ \text{N}
+\qquad
+\text{FOS} = \frac{110{,}245}{50{,}043} = 2.20$$
+ 
+**Member $CD$:**
+ 
+$$P_{cr} = \frac{\pi^2 (200\times10^9)(2.011\times10^{-6})}{(3.606)^2} = 305{,}293\ \text{N}
+\qquad
+\text{FOS} = \frac{305{,}293}{30{,}066} = 10.15$$
+ 
+All three members exceed the required $\text{FOS} = 2$, and $BC$ is the critical one.
+
  
 | Member | $L$ (m) | $P_{axial}$ (N) | $P_{cr}$ (N) | FOS |
 |---|---|---|---|---|
@@ -128,13 +151,7 @@ $$\text{FOS} = \frac{\pi^2 (200\times10^9)(2.011\times10^{-6})}{L^2\,P_{axial}} 
 | $BC$ | $6$ | $50{,}043$ | $110{,}245$ | $2.20$ |
 | $CD$ | $\sqrt{13} = 3.606$ | $30{,}066$ | $305{,}293$ | $10.15$ |
  
-Example, member $BC$:
- 
-$$P_{cr} = \frac{\pi^2 (200\times10^9)(2.011\times10^{-6})}{6^2} = 110{,}245\ \text{N}
-\qquad
-\text{FOS} = \frac{110{,}245}{50{,}043} = 2.20$$
- 
-All three members exceed the required $\text{FOS} = 2$, and $BC$ is the critical one.
+
  
 ## 6. Fracture (Yield) Analysis (Members in Tension)
  
