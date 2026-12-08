@@ -26,9 +26,9 @@ $$6\ \text{m} \qquad \text{and} \qquad \sqrt{3^2 + 2^2} = 3.6\ \text{m}$$
  
 ### Material: structural steel
  
-| Density | Yield tension, $\sigma_y$ | Yield shear, $\tau_y$ | $E$ | $G$ |
+| Density | Yield tension, $\sigma_y$ | $E$ | 
 |---|---|---|---|---|
-| $7860\ \text{kg/m}^3$ | $250\ \text{MPa}$ | $145\ \text{MPa}$ | $200\ \text{GPa}$ ($29\times10^6\ \text{psi}$) | $77\ \text{GPa}$ |
+| $7860\ \text{kg/m}^3$ | $250\ \text{MPa}$  | $200\ \text{GPa}$ ($29\times10^6\ \text{psi}$) |
  
 ### Prototype
  <img width="900" height="444" alt="Screenshot 2026-12-08 at 4 20 59 PM" src="https://github.com/user-attachments/assets/cf4e2a5f-7233-40d1-bcb2-7e04c21e53c3" />
