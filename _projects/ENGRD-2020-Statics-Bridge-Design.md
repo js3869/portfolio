@@ -170,6 +170,34 @@ r = \sqrt{\frac{2\,(30{,}066)}{\pi\,(250\times10^6)}} = 8.75\ \text{mm}$$
 Cross-sectional area:
  
 $$A = \pi r^2 = \pi (0.04)^2 = 5.027\times10^{-3}\ \text{m}^2$$
+
+Worked calculation for each member:
+ 
+**Member $AE$:**
+ 
+$$\sigma = \frac{25{,}021}{5.027\times10^{-3}} = 4.98\ \text{MPa}
+\qquad
+\text{FOS} = \frac{250}{4.98} = 50.2$$
+ 
+**Member $BE$:**
+ 
+$$\sigma = \frac{30{,}066}{5.027\times10^{-3}} = 5.98\ \text{MPa}
+\qquad
+\text{FOS} = \frac{250}{5.98} = 41.8$$
+ 
+**Member $CE$:**
+ 
+$$\sigma = \frac{30{,}066}{5.027\times10^{-3}} = 5.98\ \text{MPa}
+\qquad
+\text{FOS} = \frac{250}{5.98} = 41.8$$
+ 
+**Member $ED$:**
+ 
+$$\sigma = \frac{25{,}021}{5.027\times10^{-3}} = 4.98\ \text{MPa}
+\qquad
+\text{FOS} = \frac{250}{4.98} = 50.2$$
+ 
+All tension members are far above the required $\text{FOS} = 2$.
  
 | Member | $P$ (N) | $\sigma = P/A$ (MPa) | FOS $= \sigma_y/\sigma$ |
 |---|---|---|---|
@@ -177,17 +205,13 @@ $$A = \pi r^2 = \pi (0.04)^2 = 5.027\times10^{-3}\ \text{m}^2$$
 | $BE$ | $30{,}066$ | $5.98$ | $41.8$ |
 | $CE$ | $30{,}066$ | $5.98$ | $41.8$ |
 | $ED$ | $25{,}021$ | $4.98$ | $50.2$ |
- 
-Example, member $BE$:
- 
-$$\sigma = \frac{30{,}066}{5.027\times10^{-3}} = 5.98\ \text{MPa}
-\qquad
-\text{FOS} = \frac{250}{5.98} = 41.8$$
- 
-All tension members are far above the required $\text{FOS} = 2$.
+
  
 ## 7. Result
- 
+
+  <img width="900" height="444" alt="Screenshot 2026-12-08 at 4 20 59 PM" src="https://github.com/user-attachments/assets/f876c346-7dd8-4dcd-afee-1dee57716cf6" />
+
+  
 Buckling governs over yielding, so the radius from the buckling analysis is used for every member:
  
 $$\boxed{r = 40\ \text{mm}}$$
