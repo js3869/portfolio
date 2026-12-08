@@ -18,24 +18,6 @@ description: Bridge Design given parameters
 | Vertical load, $P$ | $30\ \text{kN}$ |
 | Max vertical deflection, $y_{max}$ | $0.025\ \text{m}$ |
  
-The factor of safety is defined against buckling:
- 
-$$\text{FOS} = 2 = \frac{P_{cr}}{P_{axial}}$$
- 
-where $P_{axial}$ is found in relation to the vertical load $P = 30\ \text{kN}$.
- 
-**Deflection criteria.** The maximum deflection satisfies $y_{max} = 0.025\ \text{m}$, found from either
- 
-$$EI\,y'' = M(x) \quad (y' = 0 \text{ at the maximum}) \qquad \text{or} \qquad 0.025 = \frac{FL}{AE}$$
- 
-## 2. Buckling Setup
- 
-Euler's critical load and the resulting required second moment of area:
- 
-$$P_{cr} = \frac{\pi^2 E I}{L^2}$$
- 
-$$\text{FOS} = 2 = \frac{P_{cr}}{F} = \frac{\pi^2 E I}{F L^2} \quad\Longrightarrow\quad I = \frac{2 F L^2}{\pi^2 E}$$
- 
 ### Member lengths
  
 The truss uses two member lengths:
@@ -51,9 +33,9 @@ $$6\ \text{m} \qquad \text{and} \qquad \sqrt{3^2 + 2^2} = 3.6\ \text{m}$$
 ### Prototype
  <img width="900" height="444" alt="Screenshot 2026-12-08 at 4 20 59 PM" src="https://github.com/user-attachments/assets/cf4e2a5f-7233-40d1-bcb2-7e04c21e53c3" />
 
-The prototype is doubled on the other side to form **two trusses**.
+The prototype is doubled on the other side to form **two trusses** so each truss takes on 15kip load.
  
-Joints are labelled $A$–$E$: supports at $A$ and $D$, bottom-chord joint $E$ at midspan, top-chord joints $B$ and $C$. The bottom chord spans $12\ \text{m}$ ($6\ \text{m}$ each side of $E$), the top chord $BC$ is $6\ \text{m}$ with $3\ \text{m}$ overhangs in plan, and the truss height is $2\ \text{m}$.
+Joints are labelled $A$–$E$: supports at $A$ and $D$. The bottom chord spans $12\ \text{m}$ ($6\ \text{m}$ each side of $E$), the top chord $BC$ is $6\ \text{m}$ and the truss height is $2\ \text{m}$.
  
 ## 3. Loading and Bending Check
  
