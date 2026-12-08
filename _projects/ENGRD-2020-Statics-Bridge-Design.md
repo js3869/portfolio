@@ -1,3 +1,4 @@
+<img width="900" height="444" alt="Screenshot 2026-12-08 at 4 20 59 PM" src="https://github.com/user-attachments/assets/d4353db2-732c-4347-9809-2d2521909b99" />
 ---
 layout: project
 title: ENGRD-2020-Statics-Bridge-Design
@@ -48,7 +49,8 @@ $$6\ \text{m} \qquad \text{and} \qquad \sqrt{3^2 + 2^2} = 3.6\ \text{m}$$
 | $7860\ \text{kg/m}^3$ | $250\ \text{MPa}$ | $145\ \text{MPa}$ | $200\ \text{GPa}$ ($29\times10^6\ \text{psi}$) | $77\ \text{GPa}$ |
  
 ### Prototype
- 
+ <img width="900" height="444" alt="Screenshot 2026-12-08 at 4 20 59 PM" src="https://github.com/user-attachments/assets/cf4e2a5f-7233-40d1-bcb2-7e04c21e53c3" />
+
 The prototype is doubled on the other side to form **two trusses**.
  
 Joints are labelled $A$–$E$: supports at $A$ and $D$, bottom-chord joint $E$ at midspan, top-chord joints $B$ and $C$. The bottom chord spans $12\ \text{m}$ ($6\ \text{m}$ each side of $E$), the top chord $BC$ is $6\ \text{m}$ with $3\ \text{m}$ overhangs in plan, and the truss height is $2\ \text{m}$.
