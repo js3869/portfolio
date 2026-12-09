@@ -268,18 +268,93 @@ $$n_{BC} = -1.5 \times 4448.22 = -6{,}672\ \text{N}$$
  
 $$n_{BE} = n_{CE} = 0.9014 \times 4448.22 = 4{,}010\ \text{N}$$
  
-### Member force summary with $n$
+## Deflection at $E$: $\dfrac{F\,n\,L}{A\,E}$ for Each Member
  
-| Member | Type | Force (kip) | Force (N) | $n$ (kip) | $n$ (N) |
-|---|---|---|---|---|---|
-| $AE$ | $T$ | $5.624$ | $25{,}021$ | $+0.75$ | $+3{,}336$ |
-| $AB$ | $C$ | $6.76$ | $30{,}066$ | $-0.901$ | $-4{,}010$ |
-| $BC$ | $C$ | $11.25$ | $50{,}043$ | $-1.5$ | $-6{,}672$ |
-| $BE$ | $T$ | $6.76$ | $30{,}066$ | $+0.901$ | $+4{,}010$ |
-| $CE$ | $T$ | $6.76$ | $30{,}066$ | $+0.901$ | $+4{,}010$ |
-| $CD$ | $C$ | $6.76$ | $30{,}066$ | $-0.901$ | $-4{,}010$ |
-| $ED$ | $T$ | $5.624$ | $25{,}021$ | $+0.75$ | $+3{,}336$ |
-
+The vertical deflection at $E$ is the sum of the contribution of every member:
+ 
+$$\delta_E = \sum \frac{F\,n\,L}{A\,E}$$
+ 
+Here $F$ is the real member force from the $15\ \text{kip}$ load (in N), $n$ is the unitless member force from the $1\ \text{kip}$ virtual load at $E$, and $L$ is the member length.
+ 
+### Axial stiffness
+ 
+All members have $r = 40\ \text{mm}$ and $E = 200\ \text{GPa}$:
+ 
+$$A = \pi r^2 = \pi (0.04)^2 = 5.027\times10^{-3}\ \text{m}^2$$
+ 
+$$AE = (5.027\times10^{-3})(200\times10^9) = 1.005\times10^{9}\ \text{N}$$
+ 
+### Member lengths
+ 
+$$L_{AE} = L_{BC} = L_{ED} = 6\ \text{m} \qquad L_{AB} = L_{BE} = L_{CE} = L_{CD} = \sqrt{13} = 3.606\ \text{m}$$
+ 
+### Calculation for each member
+ 
+**Member $AE$:**
+ 
+$$\frac{F\,n\,L}{AE} = \frac{(25{,}021)(0.75)(6)}{1.005\times10^{9}} = \frac{112{,}594}{1.005\times10^{9}} = 1.120\times10^{-4}\ \text{m}$$
+ 
+**Member $AB$:**
+ 
+$$\frac{F\,n\,L}{AE} = \frac{(-30{,}066)(-0.901)(3.606)}{1.005\times10^{9}} = \frac{97{,}714}{1.005\times10^{9}} = 9.72\times10^{-5}\ \text{m}$$
+ 
+**Member $BC$:**
+ 
+$$\frac{F\,n\,L}{AE} = \frac{(-50{,}043)(-1.5)(6)}{1.005\times10^{9}} = \frac{450{,}387}{1.005\times10^{9}} = 4.480\times10^{-4}\ \text{m}$$
+ 
+**Member $BE$:**
+ 
+$$\frac{F\,n\,L}{AE} = \frac{(30{,}066)(0.901)(3.606)}{1.005\times10^{9}} = \frac{97{,}714}{1.005\times10^{9}} = 9.72\times10^{-5}\ \text{m}$$
+ 
+**Member $CE$:**
+ 
+$$\frac{F\,n\,L}{AE} = \frac{(30{,}066)(0.901)(3.606)}{1.005\times10^{9}} = \frac{97{,}714}{1.005\times10^{9}} = 9.72\times10^{-5}\ \text{m}$$
+ 
+**Member $CD$:**
+ 
+$$\frac{F\,n\,L}{AE} = \frac{(-30{,}066)(-0.901)(3.606)}{1.005\times10^{9}} = \frac{97{,}714}{1.005\times10^{9}} = 9.72\times10^{-5}\ \text{m}$$
+ 
+**Member $ED$:**
+ 
+$$\frac{F\,n\,L}{AE} = \frac{(25{,}021)(0.75)(6)}{1.005\times10^{9}} = \frac{112{,}594}{1.005\times10^{9}} = 1.120\times10^{-4}\ \text{m}$$
+ 
+(For the $\sqrt{13}$ members, $|n|\,L = (0.9014)(3.6056) = 3.25$ exactly, and the products above use these unrounded values.)
+ 
+### Member force summary with $n$ and $\dfrac{F\,n\,L}{AE}$
+ 
+($T$ = tension, $C$ = compression)
+ 
+| Member | Type | Force (kip) | Force (N) | $n$ (kip) | $n$ (N) | $L$ (m) | $\dfrac{F\,n\,L}{AE}$ (m) | $\dfrac{F\,n\,L}{AE}$ (mm) |
+|---|---|---|---|---|---|---|---|---|
+| $AE$ | $T$ | $5.624$ | $25{,}021$ | $+0.75$ | $+3{,}336$ | $6$ | $1.120\times10^{-4}$ | $0.1120$ |
+| $AB$ | $C$ | $6.76$ | $30{,}066$ | $-0.901$ | $-4{,}010$ | $3.606$ | $9.72\times10^{-5}$ | $0.0972$ |
+| $BC$ | $C$ | $11.25$ | $50{,}043$ | $-1.5$ | $-6{,}672$ | $6$ | $4.480\times10^{-4}$ | $0.4480$ |
+| $BE$ | $T$ | $6.76$ | $30{,}066$ | $+0.901$ | $+4{,}010$ | $3.606$ | $9.72\times10^{-5}$ | $0.0972$ |
+| $CE$ | $T$ | $6.76$ | $30{,}066$ | $+0.901$ | $+4{,}010$ | $3.606$ | $9.72\times10^{-5}$ | $0.0972$ |
+| $CD$ | $C$ | $6.76$ | $30{,}066$ | $-0.901$ | $-4{,}010$ | $3.606$ | $9.72\times10^{-5}$ | $0.0972$ |
+| $ED$ | $T$ | $5.624$ | $25{,}021$ | $+0.75$ | $+3{,}336$ | $6$ | $1.120\times10^{-4}$ | $0.1120$ |
+| | | | | | | **Sum** | $1.061\times10^{-3}$ | $1.061$ |
+ 
+### Sum
+ 
+$$\delta_E = \sum \frac{F\,n\,L}{AE} = 2(1.120\times10^{-4}) + 4(9.72\times10^{-5}) + 4.480\times10^{-4}$$
+ 
+$$\delta_E = 2.240\times10^{-4} + 3.888\times10^{-4} + 4.480\times10^{-4} = 1.061\times10^{-3}\ \text{m} = 1.06\ \text{mm}$$
+ 
+Check with the total of the $F\,n\,L$ values:
+ 
+$$\sum F\,n\,L = 2(112{,}594) + 4(97{,}714) + 450{,}387 = 1{,}066{,}434\ \text{N·m}
+\qquad
+\delta_E = \frac{1{,}066{,}434}{1.005\times10^{9}} = 1.06\times10^{-3}\ \text{m}$$
+ 
+### Comparison with the requirement
+ 
+$$\delta_E = 1.06\ \text{mm} \;\ll\; y_{max} = 25\ \text{mm}$$
+ 
+$$\frac{y_{max}}{\delta_E} = \frac{25}{1.06} = 23.6$$
+ 
+The truss meets the deflection requirement with a large margin, so deflection does not govern the design.
+ 
 
  
  
