@@ -1,4 +1,3 @@
-
 ---
 layout: project
 title: ENGRD-2020-Statics-Bridge-Design
