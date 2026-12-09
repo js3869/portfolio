@@ -284,9 +284,6 @@ $$A = \pi r^2 = \pi (0.04)^2 = 5.027\times10^{-3}\ \text{m}^2$$
  
 $$AE = (5.027\times10^{-3})(200\times10^9) = 1.005\times10^{9}\ \text{N}$$
  
-### Member lengths
- 
-$$L_{AE} = L_{BC} = L_{ED} = 6\ \text{m} \qquad L_{AB} = L_{BE} = L_{CE} = L_{CD} = \sqrt{13} = 3.606\ \text{m}$$
  
 ### Calculation for each member
  
@@ -321,8 +318,6 @@ $$\frac{F\,n\,L}{AE} = \frac{(25{,}021)(0.75)(6)}{1.005\times10^{9}} = \frac{112
 (For the $\sqrt{13}$ members, $|n|\,L = (0.9014)(3.6056) = 3.25$ exactly, and the products above use these unrounded values.)
  
 ### Member force summary with $n$ and $\dfrac{F\,n\,L}{AE}$
- 
-($T$ = tension, $C$ = compression)
  
 | Member | Type | Force (kip) | Force (N) | $n$ (kip) | $n$ (N) | $L$ (m) | $\dfrac{F\,n\,L}{AE}$ (m) | $\dfrac{F\,n\,L}{AE}$ (mm) |
 |---|---|---|---|---|---|---|---|---|
