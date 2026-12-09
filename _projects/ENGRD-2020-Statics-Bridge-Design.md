@@ -2,6 +2,10 @@
 layout: project
 title: ENGRD-2020-Statics-Bridge-Design
 description: Bridge Design given parameters
+
+featured: True
+image: /assets/images/spaceship-design.jpg
+imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
 # Truss Design Analysis
