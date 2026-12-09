@@ -364,7 +364,7 @@ All calculations on this was done one one side of the two truss bridge. Since th
 ## 7. AI usage: 
 Ai used solely to turn handwritten work in latex format for github. Then manually checked and edited
 
-<img width="567" height="700" alt="Screenshot 2026-12-08 at 5 10 30 PM" src="https://github.com/user-attachments/assets/0fad8b44-5670-4329-b7c8-cc9b6aa090f6" 
-  
+<img width="567" height="700" alt="Screenshot 2026-12-08 at 5 10 30 PM" src="https://github.com/user-attachments/assets/018ad2f6-2c0c-477a-b1c9-468d5287b678" />
+
 <img width="737" height="626" alt="Screenshot 2026-12-09 at 12 19 59 AM" src="https://github.com/user-attachments/assets/680b2210-3a3f-498a-a596-8d21dc68671b" />
 
