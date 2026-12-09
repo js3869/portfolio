@@ -4,7 +4,7 @@ title: ENGRD-2020-Statics-Bridge-Design
 description: Bridge Design given parameters
 
 featured: True
-image: /assets/images/spaceship-design.jpg
+image: /assets/images/m-bridge.png
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
