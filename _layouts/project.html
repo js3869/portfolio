@@ -1,6 +1,15 @@
 ---
 layout: default
 ---
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']]
+  }
+};
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
 {% assign year = page.path | split: "/" | last | slice: 0, 4 %}
 {% assign yearnum = year | plus: 0 %}
