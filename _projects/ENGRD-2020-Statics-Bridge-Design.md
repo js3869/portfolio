@@ -315,8 +315,7 @@ $$\frac{F\,n\,L}{AE} = \frac{(-30{,}066)(-0.901)(3.606)}{1.005\times10^{9}} = \f
  
 $$\frac{F\,n\,L}{AE} = \frac{(25{,}021)(0.75)(6)}{1.005\times10^{9}} = \frac{112{,}594}{1.005\times10^{9}} = 1.120\times10^{-4}\ \text{m}$$
  
-(For the $\sqrt{13}$ members, $|n|\,L = (0.9014)(3.6056) = 3.25$ exactly, and the products above use these unrounded values.)
- 
+
 ### Member force summary with $n$ and $\dfrac{F\,n\,L}{AE}$
  
 | Member | Type | Force (kip) | Force (N) | $n$ (kip) | $n$ (N) | $L$ (m) | $\dfrac{F\,n\,L}{AE}$ (m) | $\dfrac{F\,n\,L}{AE}$ (mm) |
