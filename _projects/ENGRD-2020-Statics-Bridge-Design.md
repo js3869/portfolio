@@ -206,6 +206,100 @@ Maximum moment occurs where $\dfrac{dM}{dx} = 0$:
 $$\frac{dM}{dx} = 7.5 - 1.25x = 0 \quad\Longrightarrow\quad x = \frac{7.5}{1.25} = 6\ \text{m}$$
  
 $$M_{max} = 7.5(6) - \frac{1.25(6)^2}{2} = 22.5$$
+
+## Deflection analysis
+ 
+To check the deflection at midspan, the $15\ \text{kip}$ distributed load is removed and a single **virtual load of $1\ \text{kip}$** is applied downward at joint $E$. The force in each member caused by this virtual load is called $n$.
+ 
+### Setup
+ 
+By symmetry the reactions are equal:
+ 
+$$R_A = R_D = \frac{1\ \text{kip}}{2} = 0.5\ \text{kip}$$
+ 
+Member directions use the $2\ \text{m}$ rise and $3\ \text{m}$ run, with $\sqrt{2^2+3^2} = \sqrt{13}$:
+ 
+$$\sin\theta = \frac{2}{\sqrt{13}} = 0.5547 \qquad \cos\theta = \frac{3}{\sqrt{13}} = 0.8321$$
+ 
+**Sign convention:** every member is assumed to be in tension (force arrows point away from the joint). A positive $n$ means tension and a negative $n$ means compression.
+ 
+### Joint $A$
+ 
+Forces: $0.5\ \text{kip}$ up, $n_{AB}$ up and to the right, $n_{AE}$ to the right.
+ 
+$$\sum F_y = 0:\quad 0.5 + n_{AB}\left(\frac{2}{\sqrt{13}}\right) = 0 \quad\Rightarrow\quad n_{AB} = -\frac{0.5\sqrt{13}}{2} = -0.901$$
+ 
+$$\sum F_x = 0:\quad n_{AE} + n_{AB}\left(\frac{3}{\sqrt{13}}\right) = 0 \quad\Rightarrow\quad n_{AE} = -(-0.901)(0.8321) = +0.75$$
+ 
+### Joint $B$
+ 
+Forces: $n_{AB}$ down and to the left, $n_{BE}$ down and to the right, $n_{BC}$ to the right.
+ 
+$$\sum F_y = 0:\quad -n_{AB}\left(\frac{2}{\sqrt{13}}\right) - n_{BE}\left(\frac{2}{\sqrt{13}}\right) = 0 \quad\Rightarrow\quad n_{BE} = -n_{AB} = +0.901$$
+ 
+$$\sum F_x = 0:\quad -n_{AB}\left(\frac{3}{\sqrt{13}}\right) + n_{BE}\left(\frac{3}{\sqrt{13}}\right) + n_{BC} = 0$$
+ 
+$$n_{BC} = (n_{AB} - n_{BE})\left(\frac{3}{\sqrt{13}}\right) = (-0.901 - 0.901)(0.8321) = -1.5$$
+ 
+### Joint $E$
+ 
+Forces: $1\ \text{kip}$ down, $n_{BE}$ up and to the left, $n_{CE}$ up and to the right, $n_{AE}$ to the left, $n_{ED}$ to the right.
+ 
+$$\sum F_y = 0:\quad n_{BE}\left(\frac{2}{\sqrt{13}}\right) + n_{CE}\left(\frac{2}{\sqrt{13}}\right) - 1 = 0$$
+ 
+$$n_{CE} = \frac{1}{0.5547} - 0.901 = 1.803 - 0.901 = +0.901$$
+ 
+$$\sum F_x = 0:\quad -n_{AE} - n_{BE}\left(\frac{3}{\sqrt{13}}\right) + n_{CE}\left(\frac{3}{\sqrt{13}}\right) + n_{ED} = 0$$
+ 
+$$n_{ED} = 0.75 + (0.901)(0.8321) - (0.901)(0.8321) = +0.75$$
+ 
+### Joint $C$
+ 
+Forces: $n_{BC}$ to the left, $n_{CE}$ down and to the left, $n_{CD}$ down and to the right.
+ 
+$$\sum F_y = 0:\quad -n_{CE}\left(\frac{2}{\sqrt{13}}\right) - n_{CD}\left(\frac{2}{\sqrt{13}}\right) = 0 \quad\Rightarrow\quad n_{CD} = -n_{CE} = -0.901$$
+ 
+Check:
+ 
+$$\sum F_x = -n_{BC} - n_{CE}\left(\frac{3}{\sqrt{13}}\right) + n_{CD}\left(\frac{3}{\sqrt{13}}\right) = 1.5 - 0.75 - 0.75 = 0 \quad\checkmark$$
+ 
+### Joint $D$
+ 
+Forces: $0.5\ \text{kip}$ up, $n_{CD}$ up and to the left, $n_{ED}$ to the left.
+ 
+Checks:
+ 
+$$\sum F_y = 0.5 + n_{CD}\left(\frac{2}{\sqrt{13}}\right) = 0.5 - 0.5 = 0 \quad\checkmark$$
+ 
+$$\sum F_x = -n_{ED} - n_{CD}\left(\frac{3}{\sqrt{13}}\right) = -0.75 + 0.75 = 0 \quad\checkmark$$
+ 
+### Converting $n$ to newtons
+ 
+The virtual load is $1\ \text{kip} = 4448.22\ \text{N}$, so $n$ in newtons is $n \times 4448.22$:
+ 
+$$n_{AE} = n_{ED} = 0.75 \times 4448.22 = 3{,}336\ \text{N}$$
+ 
+$$n_{AB} = n_{CD} = -0.9014 \times 4448.22 = -4{,}010\ \text{N}$$
+ 
+$$n_{BC} = -1.5 \times 4448.22 = -6{,}672\ \text{N}$$
+ 
+$$n_{BE} = n_{CE} = 0.9014 \times 4448.22 = 4{,}010\ \text{N}$$
+ 
+### Member force summary with $n$
+ 
+($T$ = tension, $C$ = compression)
+ 
+| Member | Type | Force (kip) | Force (N) | $n$ (kip) | $n$ (N) |
+|---|---|---|---|---|---|
+| $AE$ | $T$ | $5.624$ | $25{,}021$ | $+0.75$ | $+3{,}336$ |
+| $AB$ | $C$ | $6.76$ | $30{,}066$ | $-0.901$ | $-4{,}010$ |
+| $BC$ | $C$ | $11.25$ | $50{,}043$ | $-1.5$ | $-6{,}672$ |
+| $BE$ | $T$ | $6.76$ | $30{,}066$ | $+0.901$ | $+4{,}010$ |
+| $CE$ | $T$ | $6.76$ | $30{,}066$ | $+0.901$ | $+4{,}010$ |
+| $CD$ | $C$ | $6.76$ | $30{,}066$ | $-0.901$ | $-4{,}010$ |
+| $ED$ | $T$ | $5.624$ | $25{,}021$ | $+0.75$ | $+3{,}336$ |
+
+ 
  
 ## 6. Result
 
