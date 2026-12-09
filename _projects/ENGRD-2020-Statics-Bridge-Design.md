@@ -336,24 +336,9 @@ $$\delta_E = \sum \frac{F\,n\,L}{AE} = 2(1.120\times10^{-4}) + 4(9.72\times10^{-
  
 $$\delta_E = 2.240\times10^{-4} + 3.888\times10^{-4} + 4.480\times10^{-4} = 1.061\times10^{-3}\ \text{m} = 1.06\ \text{mm}$$
  
-Check with the total of the $F\,n\,L$ values:
+The truss meets the deflection requirement with a large margin so nothing needs to be changed from the original design
  
-$$\sum F\,n\,L = 2(112{,}594) + 4(97{,}714) + 450{,}387 = 1{,}066{,}434\ \text{N·m}
-\qquad
-\delta_E = \frac{1{,}066{,}434}{1.005\times10^{9}} = 1.06\times10^{-3}\ \text{m}$$
- 
-### Comparison with the requirement
- 
-$$\delta_E = 1.06\ \text{mm} \;\ll\; y_{max} = 25\ \text{mm}$$
- 
-$$\frac{y_{max}}{\delta_E} = \frac{25}{1.06} = 23.6$$
- 
-The truss meets the deflection requirement with a large margin, so deflection does not govern the design.
- 
-
- 
- 
-## 6. Result
+## 7. Result
 
   <img width="900" height="444" alt="Screenshot 2026-12-08 at 4 20 59 PM" src="https://github.com/user-attachments/assets/f876c346-7dd8-4dcd-afee-1dee57716cf6" />
 
@@ -364,6 +349,10 @@ Buckling governs over yielding, so the radius from the buckling analysis is used
 $$\boxed{r = 40\ \text{mm}}$$
  
 The lowest factor of safety in the truss is $\text{FOS} = 2.20$, in compression member $BC$.
+
+The truss experiences a deflection of 1.06mm which is below the maximum 25mm deflection. 
+
+All calculations on this was done one one side of the two truss bridge. Since they are symmetric, all calculations would be the same on the other side for a total load of 30 Kips.
  
 ## 7. AI usage: 
 Ai used solely to turn handwritten work in latex format for github. Then manually checked and edited
